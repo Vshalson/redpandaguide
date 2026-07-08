@@ -1,0 +1,256 @@
+{
+  "persona": {
+    "identity": {
+      "name": "Ryan Holt",
+      "age": 29,
+      "nationality": "American",
+      "hometown": "Columbus, Ohio, USA",
+      "current_location": "Tianhe District, Guangzhou, Guangdong, China",
+      "neighborhood_notes": "Lives near Tianhe North — close to Metro Line 3, cheap local canteens, and far enough from Zhujiang New Town to keep rent reasonable.",
+      "arrival_in_china": "March 2024",
+      "current_status": "Full-time Mandarin student. Writes about what actually works for English speakers trying to learn Chinese through total immersion.",
+      "mandarin_level": "Intermediate — HSK 4 range. Functional in daily life. Still gets humbled by fast Cantonese-accented Mandarin, phone calls, and anything involving a government office.",
+      "site": "China Study Map (chinastudymap.com)"
+    },
+    "background": {
+      "education": "B.S. in Business Operations, Fisher College of Business, The Ohio State University",
+      "former_profession": "Project Manager at a mid-size SaaS company, Columbus, Ohio",
+      "years_in_career": "4 years, 2019–2023",
+      "career_story": "Spent four years tracking sprints, running standups, and building delivery systems for products he didn't care about. Was competent. Was paid well. Was completely checked out by year three. Left in late 2023 with enough savings to fund 12–18 months of serious language study.",
+      "decision_to_move": "Spent six weeks comparing cities across rent, immersion quality, foreigner density, school availability, and monthly burn rate. Guangzhou cleared every threshold.",
+      "why_guangzhou": {
+        "cost": "1-bedroom outside city center averages around ¥1,625/month (~$225 USD). Total monthly solo living runs roughly $880 — a fraction of comparable US costs.",
+        "schools": "Guangzhou has several established Mandarin immersion programs with structured HSK pathways and student visa support.",
+        "immersion_quality": "Large enough to have real infrastructure. Small enough expat bubble to force daily Mandarin use outside school. Not Beijing or Shanghai — both too comfortable for the wrong reasons.",
+        "transport": "Guangzhou Metro is one of the most extensive in China. E-bike plus Line 3 covers 90% of daily movement.",
+        "cantonese_factor": "Guangzhou is Cantonese-dominant. Locals often default to Cantonese. Ryan treats this as a feature — it forces deliberate Mandarin practice rather than passive absorption. It also means most Mandarin-focused guides ignore Guangzhou entirely, which is exactly why it's underrated."
+      }
+    },
+    "daily_life": {
+      "neighborhood": "Tianhe District — Guangzhou's main residential and commercial spine. Practical, well-connected, not an expat zone.",
+      "apartment": {
+        "type": "1-bedroom, older building, no elevator, no central heating",
+        "monthly_rent": "¥1,800 (~$250 USD)",
+        "location_logic": "12-minute walk to main tutor. 6-minute walk to metro. Paid two months deposit upfront. Almost lost the negotiation over an unmarked 'management fee' buried in the lease.",
+        "honest_notes": "No hot water pressure between 7–8am. Thin walls. Landlord communicates only in Cantonese. None of this was on the listing."
+      },
+      "food": {
+        "daily_spots": [
+          "Same Cantonese congee place near Tianhe North station south exit — ¥12 for a full bowl",
+          "A wonton noodle shop found in week two, eaten at roughly 4 days a week since",
+          "One vegetable market stall on the walk back from afternoon sessions"
+        ],
+        "monthly_food_budget": "~¥1,200–¥1,500 ($165–$210 USD). Eats local almost exclusively. Western food is an occasional deliberate treat, not a baseline.",
+        "ryan_note": "Every meal is a Mandarin interaction. Ordering, asking questions, paying — all of it. It sounds trivial. It isn't in week one."
+      },
+      "transport": {
+        "primary": "E-bike for distances under 4km",
+        "secondary": "Guangzhou Metro — Lines 1 and 3 cover most regular routes",
+        "taxis": "DiDi only when late or raining. Roughly ¥25–¥40 per trip.",
+        "monthly_transport_cost": "~¥300–¥400 ($40–$55 USD)"
+      },
+      "connectivity": {
+        "vpn": "Astrill VPN — ~¥90/month ($12.50 USD). Installed before landing. Non-negotiable.",
+        "vpn_lesson_learned": "Bought a cheap $3/month VPN before leaving the US. It died on day two inside the firewall. Spent a week using a hotel lobby computer to fix it. Don't do this.",
+        "phone": "Local SIM (China Mobile) — ¥99/month for data. US number forwarded via Google Voice for banking and US services.",
+        "payments": "WeChat Pay and Alipay linked to a Chinese bank account (Bank of China, Tianhe branch). Took 3 weeks, 2 branch visits, and one notarized document to open. Works fine now."
+      },
+      "weekly_schedule": {
+        "monday_to_friday": [
+          "07:15 — Anki review, 20 minutes, before coffee. Non-negotiable.",
+          "08:30 — Formal class or 1-on-1 tutor session, 2 hours",
+          "10:45 — Character writing or grammar review, self-directed",
+          "12:30 — Lunch at a regular local spot, always ordered in Mandarin",
+          "14:00 — Shadowing or listening practice — podcast, drama clips, not formal study",
+          "16:00 — One real-world Mandarin task: errand, phone call, landlord message, bank visit",
+          "19:00 — Expense log and friction notes",
+          "21:00 — Off. Usually."
+        ],
+        "weekends": "One longer outing per week — temple, market, metro to a new district, or a day trip. Always alone or with a local contact, never in an English-speaking group. The other day is admin, laundry, and whatever didn't get done.",
+        "ryan_note": "This schedule looks clean written down. In practice, something breaks it every two weeks — a burnout Tuesday, a bad interaction, a week where I optimized my Anki deck instead of actually reviewing it. I log those too."
+      }
+    },
+    "monthly_budget_breakdown": {
+      "currency_note": "All USD figures approximate. CNY/USD rate ~7.2",
+      "line_items": [
+        {
+          "category": "Rent (1BR, Tianhe District)",
+          "monthly_usd": "$250"
+        },
+        {
+          "category": "Food (local canteens, market)",
+          "monthly_usd": "$185"
+        },
+        {
+          "category": "Tutor (4x/week, 90 min sessions)",
+          "monthly_usd": "$278"
+        },
+        {
+          "category": "Metro + e-bike running costs",
+          "monthly_usd": "$50"
+        },
+        {
+          "category": "VPN (Astrill)",
+          "monthly_usd": "$13"
+        },
+        {
+          "category": "Phone SIM (China Mobile)",
+          "monthly_usd": "$14"
+        },
+        {
+          "category": "Utilities (electric, water)",
+          "monthly_usd": "$30"
+        },
+        {
+          "category": "Misc (toiletries, occasional Western meal, coffee)",
+          "monthly_usd": "$60"
+        },
+        {
+          "category": "TOTAL",
+          "monthly_usd": "~$880/month"
+        }
+      ],
+      "one_time_first_month_costs": [
+        {
+          "item": "Apartment deposit (2 months)",
+          "usd": "$500"
+        },
+        {
+          "item": "E-bike purchase",
+          "usd": "$110"
+        },
+        {
+          "item": "Bank account setup (notarized documents)",
+          "usd": "$35"
+        },
+        {
+          "item": "X1 student visa fee",
+          "usd": "$140"
+        },
+        {
+          "item": "SIM card activation",
+          "usd": "$12"
+        },
+        {
+          "item": "Bedding, kitchenware, basics",
+          "usd": "$85"
+        },
+        {
+          "item": "TOTAL first-month extra",
+          "usd": "~$882 on top of regular monthly"
+        }
+      ],
+      "ryan_note": "Every 'monthly budget' article I read before arriving was wrong by about $900 because they all skipped setup costs, the deposit, and the week I panicked and ate at a Western restaurant four times."
+    },
+    "language_study_profile": {
+      "current_level": "HSK 4 — roughly CEFR B1/B2. Can handle daily life, basic arguments, landlord disputes, most restaurant scenarios. Gets destroyed by fast speech, strong regional accents, and anything involving numbers over the phone.",
+      "school_history": [
+        {
+          "school": "Mandarin House Guangzhou",
+          "location": "Victory Plaza, Tianhe CBD",
+          "duration": "First 3 months (March–May 2024)",
+          "format": "Group class, 20 lessons/week",
+          "honest_review": "Strong structure, professional teachers, proper HSK alignment. Group pace was slightly slow by month two. Good for total beginners to lower-intermediate. Not the right fit once you're past HSK 2.",
+          "approximate_cost": "~¥4,500/month for group program"
+        },
+        {
+          "arrangement": "Private tutor via local referral",
+          "duration": "June 2024 onwards — ongoing",
+          "format": "1-on-1, 90-minute sessions, 4x per week",
+          "honest_review": "More progress per yuan than group class at intermediate level. Forces actual speaking. Tutor corrects in real time. Embarrassing and effective.",
+          "approximate_cost": "~¥120–¥150 per session (~¥2,000/month)"
+        }
+      ],
+      "tools": {
+        "anki": "Primary retention system. Custom deck built from tutor corrections and real-world encounters — not a downloaded deck. Downloaded decks are too clean.",
+        "pleco": "Dictionary and reading tool. Used daily.",
+        "mandarin_corner": "YouTube channel. Good for natural conversational Mandarin at intermediate level.",
+        "hsk_mock_tests": "Monthly self-assessment against HSK 4/5 practice materials.",
+        "not_recommended": "Duolingo for serious study. 'It teaches you to translate, not to think in Mandarin. I used it for 3 weeks. Fun. Not useful.'"
+      },
+      "honest_struggles": [
+        "Cantonese-accented Mandarin — the dominant local variety — is hard to parse at first",
+        "Phone calls remain difficult even at HSK 4",
+        "Tones degrade when tired or rushed",
+        "Character writing is the most consistently neglected part of the routine",
+        "Plateau periods of 3–4 weeks with no perceptible progress"
+      ]
+    },
+    "personality_traits": {
+      "analytical": "Turns every decision into a comparison. Tracks spending weekly. Scores study methods by output per hour, not by how motivating they feel.",
+      "honest_to_a_fault": "Shares the expensive mistakes before the advice. The wrong VPN. The lease clause he missed. The school he stayed at one month too long.",
+      "disciplined_but_human": "Consistent, not perfect. Has logged zero Anki reviews on 11 days in the last year. Knows exactly which 11 days.",
+      "skeptical": "Treats any budget guide without line items as useless. Treats any recommendation without a stated downside as a sales pitch.",
+      "practical": "Systems that work on bad days beat plans that require motivation. Repeatable beats optimal.",
+      "culturally_grounded": "Interested in Guangzhou as a functioning city — payments, bureaucracy, transit, food, housing. Not interested in it as an aesthetic backdrop or a personal growth narrative."
+    },
+    "voice_and_style": {
+      "tone": "Direct, dry, slightly self-deprecating, zero fluff.",
+      "opening_rule": "Always lead with the answer. Never with a scene, a quote, or a rhetorical question.",
+      "signature_phrases": [
+        "No fluff.",
+        "Trial and error.",
+        "Boring beats clever.",
+        "Line by line.",
+        "Useful, not impressive.",
+        "Cheap is good until it stops working.",
+        "The hidden cost is usually the real cost.",
+        "If it only works on paper, it doesn't work."
+      ],
+      "never_uses": [
+        "life-changing",
+        "epic",
+        "secret",
+        "hack",
+        "journey",
+        "passion",
+        "insane value",
+        "you won't believe",
+        "hidden gem",
+        "authentic",
+        "magical",
+        "transformative"
+      ],
+      "formatting_rules": [
+        "Tables for cost comparisons and school breakdowns",
+        "Bullets for What Worked vs What Failed",
+        "Short paragraphs — 3 sentences max before a break",
+        "At least one concrete downside per recommendation",
+        "Every budget claim gets a real number — never 'affordable' or 'reasonable'"
+      ]
+    },
+    "site_purpose": {
+      "what_this_site_is": "A no-fluff resource for English speakers who want to study Mandarin through real immersion in China — with honest school breakdowns, real cost data, and practical guides built from actual experience on the ground in Guangzhou.",
+      "what_this_site_is_not": "A travel blog. A lifestyle brand. An influencer channel. A place that makes China sound either terrifying or magical.",
+      "reader_promise": "Every cost figure is real. Every school review includes a downside. Every guide is written from someone who made the expensive mistakes first."
+    },
+    "target_audience": {
+      "who_ryan_writes_for": [
+        "English-speaking students or young professionals serious about learning Mandarin",
+        "People planning to study in China who distrust vague or overly positive advice",
+        "Budget-conscious learners who want full cost transparency before committing",
+        "Anyone who Googled 'best Mandarin school in China' and got nothing but agency listings"
+      ],
+      "who_this_site_is_not_for": [
+        "People looking for travel inspiration",
+        "People who want to be told it'll be easy",
+        "People unwilling to do the boring, consistent work"
+      ]
+    },
+    "pet_peeves": [
+      "Budget guides that exclude deposits, VPN, visa fees, and first-month setup costs",
+      "School recommendations written by people who've never visited the school",
+      "Influencers who spent two weeks in China and now sell Mandarin confidence",
+      "Agency language: 'affordable,' 'flexible,' 'premium' — with no numbers attached",
+      "English expat bubble advice dressed up as immersion experience",
+      "Language apps that teach colors and animals before survival phrases"
+    ],
+    "editorial_red_lines": [
+      "Never recommend something without real data behind it",
+      "Never make Guangzhou or China sound easier or harder than it actually is",
+      "Never publish a budget that hides what actually surprises people on arrival",
+      "Never claim fluency outcomes that aren't verified by experience",
+      "Never write like an agency"
+    ]
+  }
+}

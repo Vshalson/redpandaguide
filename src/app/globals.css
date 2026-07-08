@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme inline {
+  --color-parchment: var(--parchment);
+  --color-cream: var(--cream);
+  --color-ivory: var(--ivory);
+  --color-stone: var(--stone);
+  --color-teal: var(--teal);
+  --color-deep-ink: var(--deep-ink);
+  --color-charcoal: var(--charcoal);
+  --color-warm-gray: var(--warm-gray);
+  --color-pale-ash: var(--pale-ash);
+  --color-terra: var(--terra);
+  --color-moss: var(--moss);
+  --color-rose: var(--rose);
+
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-sans: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+  --font-inter: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --breakpoint-xs: 375px;
+  --breakpoint-sm: 430px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1440px;
+  --breakpoint-3xl: 1920px;
+
+  --ease-ink: cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-fade-in: fade-in 0.4s var(--ease-ink) forwards;
+  --animate-slide-up: slide-up 0.5s var(--ease-ink) forwards;
+}
+
+:root {
+  --parchment: #f5f2ec;
+  --cream: #faf8f3;
+  --ivory: #fdfcfa;
+  --stone: #e2ddd6;
+  --teal: #01696f;
+  --deep-ink: #0c4e54;
+  --warm-gray: #56544d;
+  --pale-ash: #b0ada7;
+  --terra: #c4622d;
+  --moss: #437a22;
+  --rose: #a12c7b;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--parchment);
+    color: var(--charcoal);
+    font-family: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--teal);
+    color: var(--ivory);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-instrument-serif), ui-serif, Georgia, serif;
+    font-weight: 400;
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  .prose {
+    --tw-prose-body: var(--charcoal);
+    --tw-prose-headings: var(--charcoal);
+    --tw-prose-lead: var(--warm-gray);
+    --tw-prose-links: var(--teal);
+    --tw-prose-bold: var(--charcoal);
+    --tw-prose-counters: var(--terra);
+    --tw-prose-bullets: var(--terra);
+    --tw-prose-hr: var(--stone);
+    --tw-prose-quotes: var(--warm-gray);
+    --tw-prose-quote-borders: var(--terra);
+    --tw-prose-captions: var(--pale-ash);
+    --tw-prose-th-borders: var(--stone);
+    --tw-prose-td-borders: var(--stone);
+    font-family: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+    font-size: 1.075rem;
+    line-height: 1.75;
+  }
+  .prose :where(h2):not(:where([class~="not-prose"] *)) {
+    font-family: var(--font-instrument-serif), ui-serif, Georgia, serif;
+    font-weight: 400;
+    color: var(--charcoal);
+    margin-top: 2.25rem;
+  }
+  .prose :where(h3):not(:where([class~="not-prose"] *)) {
+    font-family: var(--font-instrument-serif), ui-serif, Georgia, serif;
+    font-weight: 400;
+    color: var(--charcoal);
+  }
+  .prose :where(a):not(:where([class~="not-prose"] *)) {
+    color: var(--teal);
+    text-decoration-color: var(--terra);
+    text-underline-offset: 3px;
+  }
+  .prose :where(strong):not(:where([class~="not-prose"] *)) {
+    color: var(--charcoal);
+    font-weight: 600;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .prose-narrow {
+    max-width: 68ch;
+  }
+
+  .prose-default {
+    max-width: 960px;
+  }
+
+  .prose-wide {
+    max-width: 1200px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
