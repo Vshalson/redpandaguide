@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Instrument_Serif, Inter } from "next/font/google";
 import "./globals.css";
 import { MotionProvider } from "@/components/providers/motion-config";
+import { JsonLd } from "@/components/json-ld";
+import { site } from "@/data/site";
 
 const instrumentSerif = Instrument_Serif({
   variable: "--font-instrument-serif",
@@ -20,8 +22,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://redpandaguide.com"),
   title: {
-    default: "Red Panda Guide — Your Friendly Guide to Learning Chinese & Studying in China",
-    template: "%s — Red Panda Guide",
+    default: "Red Panda Guide | Your Friendly Guide to Learning Chinese & Studying in China",
+    template: "%s | Red Panda Guide",
   },
   description:
     "The independent, no-fluff resource for learning Mandarin and studying in China on a student visa. Honest school comparisons, real cost data, visa walkthroughs, and city guides — written from Guangzhou by someone still doing it. Brought to you by Red Panda Guide.",
@@ -79,6 +81,18 @@ export default function RootLayout({
         >
           Skip to content
         </a>
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            name: site.name,
+            url: site.url,
+            logo: `${site.url}/favicon.svg`,
+            description: site.tagline,
+            email: site.contact.email,
+            founder: { "@type": "Person", name: site.author.name },
+          }}
+        />
         <MotionProvider>{children}</MotionProvider>
       </body>
     </html>

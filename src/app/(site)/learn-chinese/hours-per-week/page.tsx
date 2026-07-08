@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   },
 };
 
+import { JsonLd } from "@/components/json-ld";
 import { ContentPage } from "@/components/sections/content-page";
 
 export default function Page() {
@@ -19,6 +20,17 @@ export default function Page() {
       subheadline="The realistic study schedules that lead to fluency — and the ones that don't."
       breadcrumbs={[{ label: "Home", href: "/" }, { label: "Learn Chinese", href: "/learn-chinese/" }, { label: "Hours Per Week" }]}
     >
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://redpandaguide.com/" },
+            { "@type": "ListItem", position: 2, name: "Learn Chinese", item: "https://redpandaguide.com/learn-chinese/" },
+            { "@type": "ListItem", position: 3, name: "Hours Per Week" },
+          ],
+        }}
+      />
       <p className="text-lg text-warm-gray leading-relaxed mb-6">
         The number of hours you study each week is the single biggest predictor of how fast you'll learn Chinese. But more is not always better — consistency matters more than intensity.
       </p>

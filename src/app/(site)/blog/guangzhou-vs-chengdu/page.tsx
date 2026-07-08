@@ -32,6 +32,17 @@ export default function Page() {
           publisher: { "@type": "Organization", name: "Red Panda Guide" },
         }}
       />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://redpandaguide.com/" },
+            { "@type": "ListItem", position: 2, name: "Blog", item: "https://redpandaguide.com/blog/" },
+            { "@type": "ListItem", position: 3, name: "City Comparison" },
+          ],
+        }}
+      />
       <ContentPage
       headline="Guangzhou vs Chengdu: A Student's Honest Comparison"
       subheadline="Two cities, two personalities. Which one fits your study style?"

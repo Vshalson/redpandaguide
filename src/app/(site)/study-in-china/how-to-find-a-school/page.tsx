@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "/study-in-china/how-to-find-a-school/" },
 
-  title: "How to Find a School in China | Red Panda Guide",
+  title: "How to Find a School in China",
   description: "Complete step-by-step guide to finding a Mandarin school in China. University vs private programs, city choice, rankings, entry requirements, and how to apply.",
   openGraph: {
     images: [{ url: "/og/study-in-china/how-to-find-a-school.png", width: 1200, height: 630 }],

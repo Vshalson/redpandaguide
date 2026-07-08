@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
   
-  title: "Learn Chinese in China — A Practical Guide",
+  title: "Learn Chinese in China: A Practical Guide",
   description: "Honest, practical guidance for learning Mandarin in China. Compare cities, student visas, language schools, and budgets from real student experiences.",
   openGraph: {
     images: [{ url: "/og/home.png", width: 1200, height: 630 }],

@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   },
 };
 
+import { JsonLd } from "@/components/json-ld";
 import { ContentPage } from "@/components/sections/content-page";
 
 export default function Page() {
@@ -19,6 +20,17 @@ export default function Page() {
       subheadline="Which format actually works better for Mandarin? The honest pros and cons of each."
       breadcrumbs={[{ label: "Home", href: "/" }, { label: "Learn Chinese", href: "/learn-chinese/" }, { label: "Online vs In-Person" }]}
     >
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://redpandaguide.com/" },
+            { "@type": "ListItem", position: 2, name: "Learn Chinese", item: "https://redpandaguide.com/learn-chinese/" },
+            { "@type": "ListItem", position: 3, name: "Online vs In-Person" },
+          ],
+        }}
+      />
       <p className="text-lg text-warm-gray leading-relaxed mb-6">
         Both online and in-person Chinese classes have their place. The right choice depends on your budget, schedule, location, and how quickly you need to progress.
       </p>

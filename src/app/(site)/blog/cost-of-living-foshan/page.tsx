@@ -33,6 +33,17 @@ export default function Page() {
           publisher: { "@type": "Organization", name: "Red Panda Guide" },
         }}
       />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://redpandaguide.com/" },
+            { "@type": "ListItem", position: 2, name: "Blog", item: "https://redpandaguide.com/blog/" },
+            { "@type": "ListItem", position: 3, name: "Cost Breakdown" },
+          ],
+        }}
+      />
       <ContentPage
       headline="The True Cost of Living in Foshan as a Student"
       subheadline="Every dollar I spent in 12 months, line by line."

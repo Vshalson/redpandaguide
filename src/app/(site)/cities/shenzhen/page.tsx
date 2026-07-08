@@ -145,7 +145,7 @@ export default function Page() {
       <CityComparisonStrip
         cities={[
           { name: "Guangzhou", tagline: "Affordable, Authentic, Underrated", cost: "$", href: "/cities/guangzhou/" },
-          { name: "Hong Kong", tagline: "Just across the border", cost: "$$$", href: "/cities/" },
+          { name: "Beijing", tagline: "Historic, Political, Harsh Winters", cost: "$$$", href: "/cities/beijing/" },
           { name: "Zhuhai", tagline: "Coastal, Relaxed, Near Macau", cost: "$$", href: "/cities/zhuhai/" },
         ]}
       />

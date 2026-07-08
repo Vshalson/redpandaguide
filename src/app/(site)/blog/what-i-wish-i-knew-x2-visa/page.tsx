@@ -38,6 +38,17 @@ export default function Page() {
           },
         }}
       />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://redpandaguide.com/" },
+            { "@type": "ListItem", position: 2, name: "Blog", item: "https://redpandaguide.com/blog/" },
+            { "@type": "ListItem", position: 3, name: "X2 Visa Story" },
+          ],
+        }}
+      />
       <ContentPage
       headline="What I Wish I Knew Before Applying for My X2 Visa"
       subheadline="Mistakes, surprises, and lessons from my first visa application."

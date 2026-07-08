@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "/visa-guide/x1-vs-x2/" },
   
-  title: "X1 vs X2 Visa — Which One Do You Need?",
+  title: "X1 vs X2 Visa: Which One Do You Need?",
   description: "Compare China's X1 and X2 student visas side by side: duration, requirements, documents needed, and how to choose the right visa for your study plans.",
   openGraph: {
     images: [{ url: "/og/visa-guide/x1-vs-x2.png", width: 1200, height: 630 }],

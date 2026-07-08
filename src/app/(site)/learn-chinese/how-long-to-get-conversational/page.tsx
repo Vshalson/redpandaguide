@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   },
 };
 
+import { JsonLd } from "@/components/json-ld";
 import { ContentPage } from "@/components/sections/content-page";
 
 export default function Page() {
@@ -19,6 +20,17 @@ export default function Page() {
       subheadline="Timelines based on real student data, not marketing claims."
       breadcrumbs={[{ label: "Home", href: "/" }, { label: "Learn Chinese", href: "/learn-chinese/" }, { label: "How Long" }]}
     >
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://redpandaguide.com/" },
+            { "@type": "ListItem", position: 2, name: "Learn Chinese", item: "https://redpandaguide.com/learn-chinese/" },
+            { "@type": "ListItem", position: 3, name: "How Long" },
+          ],
+        }}
+      />
       <p className="text-lg text-warm-gray leading-relaxed mb-6">
         "Conversational" means different things to different people. Ordering food is not the same as discussing politics. Let's break down realistic timelines by goal.
       </p>

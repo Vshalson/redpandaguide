@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "/visa-guide/x1-visa/" },
   
-  title: "X1 Visa — Long-Term Student Visa",
+  title: "X1 Visa: Long-Term Student Visa",
   description: "Complete guide to the X1 long-term student visa: eligibility, required documents, timeline, and step-by-step application process for studying Mandarin in China.",
   openGraph: {
     images: [{ url: "/og/visa-guide/x1-visa.png", width: 1200, height: 630 }],

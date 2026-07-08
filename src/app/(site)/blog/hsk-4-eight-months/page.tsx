@@ -33,6 +33,17 @@ export default function Page() {
           publisher: { "@type": "Organization", name: "Red Panda Guide" },
         }}
       />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://redpandaguide.com/" },
+            { "@type": "ListItem", position: 2, name: "Blog", item: "https://redpandaguide.com/blog/" },
+            { "@type": "ListItem", position: 3, name: "HSK 4 Story" },
+          ],
+        }}
+      />
       <ContentPage
       headline="How I Passed HSK 4 in 8 Months"
       subheadline="No genius required. Just consistency, immersion, and a few unconventional tactics."

@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   },
 };
 
+import { JsonLd } from "@/components/json-ld";
 import { PillarHero } from "@/components/sections/pillar-hero";
 import { GuideCard } from "@/components/ui/guide-card";
 import { TocSidebar } from "@/components/ui/toc-sidebar";
@@ -43,6 +44,16 @@ const tocItems = [
 export default function LearnChinesePage() {
   return (
     <div>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://redpandaguide.com/" },
+            { "@type": "ListItem", position: 2, name: "Learn Chinese" },
+          ],
+        }}
+      />
       <PillarHero
         headline="How to Learn Chinese"
         subheadline="Online or in-person, group or 1-on-1 — here's what actually works."

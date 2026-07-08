@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "/visa-guide/x2-visa/" },
   
-  title: "X2 Visa — Short-Term Student Visa",
+  title: "X2 Visa: Short-Term Student Visa",
   description: "Complete guide to the X2 short-term student visa: eligibility requirements, documents, application fees, and step-by-step process from enrollment to approval.",
   openGraph: {
     images: [{ url: "/og/visa-guide/x2-visa.png", width: 1200, height: 630 }],
