@@ -1,0 +1,21 @@
+{
+  "name": "Red Panda Guide",
+  "short_name": "Red Panda Guide",
+  "description": "Honest, practical guidance for learning Mandarin and studying in China.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf8eb",
+  "theme_color": "#c4622d",
+  "icons": [
+    {
+      "src": "/images/logo/favicon/favicon-192.webp",
+      "sizes": "192x192",
+      "type": "image/webp"
+    },
+    {
+      "src": "/images/logo/favicon/favicon-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}

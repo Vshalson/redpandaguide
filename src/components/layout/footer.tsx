@@ -1,8 +1,8 @@
 import Link from "next/link";
+import Image from "next/image";
 import { site } from "@/data/site";
 import { footerNav } from "@/data/navigation";
-import { ArrowRight } from "lucide-react";
-import { RedPandaMascot } from "@/components/ui/red-panda-mascot";
+import { ArrowRight, Bot } from "lucide-react";
 
 export function Footer() {
   return (
@@ -12,7 +12,13 @@ export function Footer() {
           {/* Logo + tagline */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
-              <RedPandaMascot mood="relax" className="h-10 w-10" aria-hidden />
+              <Image
+                src="/images/logo/logo-120.webp"
+                alt="Red Panda Guide logo"
+                width={40}
+                height={40}
+                className="h-10 w-10 rounded-sm"
+              />
               <span className="text-lg font-semibold tracking-tight text-charcoal">
                 Red Panda Guide
               </span>
@@ -98,13 +104,30 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 pt-8 border-t border-stone flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mt-16 pt-8 border-t border-stone flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <p className="text-xs text-pale-ash">
             &copy; {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <p className="text-xs text-pale-ash">
-            No school affiliations. No agency sponsorships. Updated 2026.
-          </p>
+          <div className="flex items-center gap-4 text-xs text-pale-ash">
+            <Link
+              href="/llms.txt"
+              className="inline-flex items-center gap-1.5 hover:text-charcoal transition-colors"
+              aria-label="llms.txt: curated index of every docs page with short descriptions"
+              title="llms.txt: curated index of every docs page with short descriptions"
+            >
+              <Bot className="w-4 h-4" />
+              llms.txt
+            </Link>
+            <Link
+              href="/llms-full.txt"
+              className="inline-flex items-center gap-1.5 hover:text-charcoal transition-colors"
+              aria-label="llms-full.txt: every docs page concatenated into a single Markdown file"
+              title="llms-full.txt: every docs page concatenated into a single Markdown file"
+            >
+              <Bot className="w-4 h-4" />
+              llms-full.txt
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

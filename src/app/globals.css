@@ -15,9 +15,8 @@
   --color-moss: var(--moss);
   --color-rose: var(--rose);
 
-  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-serif: ui-serif, Georgia, serif;
   --font-sans: "Satoshi", ui-sans-serif, system-ui, sans-serif;
-  --font-inter: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
   --breakpoint-xs: 375px;
   --breakpoint-sm: 430px;

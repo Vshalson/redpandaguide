@@ -1,23 +1,8 @@
 import type { Metadata } from "next";
-import { Instrument_Serif, Inter } from "next/font/google";
 import "./globals.css";
 import { MotionProvider } from "@/components/providers/motion-config";
 import { JsonLd } from "@/components/json-ld";
 import { site } from "@/data/site";
-
-const instrumentSerif = Instrument_Serif({
-  variable: "--font-instrument-serif",
-  subsets: ["latin"],
-  weight: ["400"],
-  style: ["normal", "italic"],
-  display: "swap",
-});
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://redpandaguide.com"),
@@ -46,8 +31,17 @@ export const metadata: Metadata = {
     card: "summary_large_image",
   },
   icons: {
-    icon: "/favicon.svg",
+    icon: [
+      { url: "/images/logo/favicon/favicon-16.png", sizes: "16x16", type: "image/png" },
+      { url: "/images/logo/favicon/favicon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/images/logo/favicon/favicon-48.png", sizes: "48x48", type: "image/png" },
+    ],
+    apple: [
+      { url: "/images/logo/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+    shortcut: "/images/logo/favicon/favicon-32.png",
   },
+  manifest: "/manifest.json",
 };
 
 export default function RootLayout({
@@ -58,7 +52,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${instrumentSerif.variable} ${inter.variable} h-full antialiased`}
+      className="h-full antialiased"
     >
       <head>
         <link rel="preconnect" href="https://api.fontshare.com" crossOrigin="anonymous" />
@@ -87,7 +81,7 @@ export default function RootLayout({
             "@type": "Organization",
             name: site.name,
             url: site.url,
-            logo: `${site.url}/favicon.svg`,
+            logo: `${site.url}/images/logo/logo-120.webp`,
             description: site.tagline,
             email: site.contact.email,
             founder: { "@type": "Person", name: site.author.name },
